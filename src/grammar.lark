@@ -1,0 +1,14 @@
+start: declaration* value?
+declaration: NAME _IS value
+?value: NUMBER -> number
+      | array
+      | reference
+array: "{" [value ("," value)*] "}"
+reference: ".[" NAME "]."
+
+_IS: /is(?![_a-zA-Z0-9])/
+NAME: /[a-zA-Z][_a-zA-Z0-9]*/
+NUMBER: /\d+/
+
+%import common.WS
+%ignore WS
