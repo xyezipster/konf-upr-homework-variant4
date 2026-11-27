@@ -1,6 +1,6 @@
 # Учебный конфигурационный язык → YAML
 
-Домашняя контрольная работа по конфигурационному управлению.
+Домашняя работа по конфигурационному управлению.
 Вариант 4, группа ИКБО-62-25. Автор: [xyezipster](https://github.com/xyezipster).
 
 Программа читает учебный язык из стандартного ввода, вычисляет константы
@@ -17,7 +17,7 @@
 Для подготовленной локальной копии на ноутбуке:
 
 ```sh
-cd "$HOME/Documents/Конфигурационное управление/konf-upr-control-variant4"
+cd "$HOME/Documents/Конфигурационное управление/konf-upr-homework-variant4"
 ```
 
 Если проект находится в другом месте, укажите его путь в команде `cd`.
@@ -240,10 +240,9 @@ run.bat < examples\web.conf
 git log --oneline
 ```
 
-Для этой контрольной работы используется отдельный репозиторий и ветка `main`.
-Пять веток предыдущих практик к этой работе не относятся.
+Код домашней работы находится в ветке `main` отдельного репозитория.
 Для сдачи нужны URL репозитория и PDF-версия README.
 
-- [Репозиторий](https://github.com/xyezipster/konf-upr-control-variant4).
+- [Репозиторий](https://github.com/xyezipster/konf-upr-homework-variant4).
 - [Грамматики Lark](https://lark-parser.readthedocs.io/en/stable/grammar.html).
 - [Документация PyYAML](https://pyyaml.org/wiki/PyYAMLDocumentation).
